@@ -1,0 +1,27 @@
+.card{
+
+    width:220px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.card h3{
+
+    color:gray;
+
+    margin-bottom:15px;
+
+}
+
+.card h1{
+
+    color:#1565ff;
+
+}

@@ -1,0 +1,75 @@
+.student-layout{
+
+    display:flex;
+
+}
+
+.student-content{
+
+    flex:1;
+
+    padding:30px;
+
+    background:#f5f7fb;
+
+    min-height:100vh;
+
+}
+
+form{
+
+    width:400px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+form label{
+
+    display:block;
+
+    margin-top:15px;
+
+    margin-bottom:5px;
+
+    font-weight:bold;
+
+}
+
+form input{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:6px;
+
+    margin-bottom:15px;
+
+}
+
+form button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#1565ff;
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+}

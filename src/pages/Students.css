@@ -1,0 +1,79 @@
+.student-layout{
+
+    display:flex;
+
+}
+
+.student-content{
+
+    flex:1;
+
+    padding:30px;
+
+    background:#f5f7fb;
+
+    min-height:100vh;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    margin-top:20px;
+
+}
+
+th{
+
+    background:#1565ff;
+
+    color:white;
+
+    padding:15px;
+
+}
+
+td{
+
+    padding:15px;
+
+    text-align:center;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+td button{
+
+    margin:5px;
+
+    padding:8px 15px;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+}
+
+td button:first-child{
+
+    background:#28a745;
+
+    color:white;
+
+}
+
+td button:last-child{
+
+    background:#dc3545;
+
+    color:white;
+
+}

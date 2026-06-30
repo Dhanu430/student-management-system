@@ -1,0 +1,41 @@
+.dashboard-container{
+
+    display:flex;
+
+}
+
+.dashboard-content{
+
+    flex:1;
+
+    padding:30px;
+
+    background:#f5f7fb;
+
+    min-height:100vh;
+
+}
+
+.dashboard-content h1{
+
+    color:#0d1b52;
+
+}
+
+.dashboard-content p{
+
+    color:gray;
+
+    margin-bottom:30px;
+
+}
+
+.card-container{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
